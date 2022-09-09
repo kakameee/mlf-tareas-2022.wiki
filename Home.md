@@ -6,4 +6,9 @@
 
 1. Instalar MobaXterm 
 
+2. xd
+
+3. lol
+
+
 
