@@ -2,7 +2,7 @@
 
 Ésta es una pequeña super guía para prender los servidores de los botitos. 
 
-##PASOS:
+## PASOS:
 
 1. Instalar MobaXterm 
 
